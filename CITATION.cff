@@ -1,8 +1,6 @@
 message: "If you use this repository or proof-of-concept dataset, please cite it."
 title: "IoT-App"
 type: software
-version: "2.0-poc"
-date-released: "2026-10-02"
 repository-code: "https://github.com/Abrar-Muhammad/Iot-App"
 license: MIT
 author:
