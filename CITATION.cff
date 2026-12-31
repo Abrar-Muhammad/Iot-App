@@ -1,4 +1,4 @@
-message: "If you use this repository or proof-of-concept dataset, please cite it."
+message: "If you use this repository please cite it."
 title: "IoT-App"
 type: software
 repository-code: "https://github.com/Abrar-Muhammad/Iot-App"
@@ -6,5 +6,5 @@ license: MIT
 author:
   - family-names: "Abrar"
     given-names: "Muhammad"
-    orcid: "https://orcid.org/0009-0009-7928-9196"
+    orcid:"https://orcid.org/0009-0009-7928-9196"
  
